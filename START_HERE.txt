@@ -1,0 +1,127 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                  🎉 VS CODE SETUP COMPLETE! 🎉                   ║
+╚══════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────┐
+│  STEP 1: SETUP ENVIRONMENT                                       │
+└──────────────────────────────────────────────────────────────────┘
+   
+   📂 Double-click this file:
+      ➜ setup.bat
+   
+   OR manually run:
+      ➜ python -m venv venv
+      ➜ venv\Scripts\activate
+      ➜ pip install -r requirements.txt
+
+┌──────────────────────────────────────────────────────────────────┐
+│  STEP 2: OPEN IN VS CODE                                         │
+└──────────────────────────────────────────────────────────────────┘
+   
+   📦 Double-click this file:
+      ➜ deep-ensembles.code-workspace
+   
+   OR in VS Code:
+      ➜ File → Open Workspace from File
+      ➜ Select: deep-ensembles.code-workspace
+
+┌──────────────────────────────────────────────────────────────────┐
+│  STEP 3: RUN THE APPLICATION                                     │
+└──────────────────────────────────────────────────────────────────┘
+   
+   🚀 Quick Method:
+      ➜ Press F5
+   
+   OR Terminal Method:
+      ➜ Ctrl + ` (open terminal)
+      ➜ python app.py
+
+┌──────────────────────────────────────────────────────────────────┐
+│  STEP 4: OPEN IN BROWSER                                         │
+└──────────────────────────────────────────────────────────────────┘
+   
+   🌐 Navigate to:
+      ➜ http://127.0.0.1:5000
+   
+   🧠 Click "Train Model" button to start training!
+
+╔══════════════════════════════════════════════════════════════════╗
+║                      QUICK REFERENCE                             ║
+╚══════════════════════════════════════════════════════════════════╝
+
+⌨️  KEYBOARD SHORTCUTS
+────────────────────────────────────────────────────────────────────
+   F5                    Start debugging (runs Flask app)
+   Ctrl + Shift + B      Run build task
+   Ctrl + Shift + P      Command palette (access all tasks)
+   Ctrl + `              Toggle terminal
+   Ctrl + Shift + D      Open debug panel
+   Ctrl + Shift + E      Open file explorer
+
+🎯 VS CODE TASKS (Ctrl+Shift+P → "Run Task")
+────────────────────────────────────────────────────────────────────
+   Setup Virtual Environment
+   Install Dependencies
+   Run Flask App
+   Train Deep Ensembles
+   Clean Python Cache
+
+📂 IMPORTANT FILES
+────────────────────────────────────────────────────────────────────
+   ⭐ app.py                       Main Flask application
+   📚 README.md                    Full documentation
+   🚀 QUICKSTART.md                Quick start guide
+   📘 MIGRATION_COMPLETE.md        Colab migration info
+   📁 PROJECT_STRUCTURE.md         This structure guide
+   🔧 setup.bat                    Setup script
+   📦 requirements.txt             Python dependencies
+
+📚 DOCUMENTATION FILES
+────────────────────────────────────────────────────────────────────
+   README.md                Comprehensive guide (5.4 KB)
+   QUICKSTART.md            Fast setup guide (1.9 KB)
+   MIGRATION_COMPLETE.md    Colab vs VS Code (5.8 KB)
+   PROJECT_STRUCTURE.md     File structure (5.7 KB)
+
+🔌 API ENDPOINTS (after starting app.py)
+────────────────────────────────────────────────────────────────────
+   GET  /                          Dashboard home
+   GET  /api/train                 Train the ensemble
+   GET  /api/results               Get training results
+   GET  /api/plot/training         Training progress plot
+   GET  /api/plot/uncertainty      Uncertainty distribution
+   GET  /api/plot/boundary         Decision boundary
+   GET  /api/plot/coverage         Coverage vs accuracy
+   GET  /api/plot/rejected         Rejected samples
+
+🛠️ TROUBLESHOOTING
+────────────────────────────────────────────────────────────────────
+   Python not found?
+      ➜ Install Python 3.8+ from python.org
+
+   Port 5000 in use?
+      ➜ Edit app.py line 334, change port to 5001
+
+   Import errors?
+      ➜ venv\Scripts\activate
+      ➜ pip install -r requirements.txt
+
+   Virtual environment not activating?
+      ➜ Close and reopen VS Code
+      ➜ Install Python extension from Extensions panel
+
+💡 PRO TIPS
+────────────────────────────────────────────────────────────────────
+   ✓ Auto-reload: Flask debug mode reloads on file changes
+   ✓ Breakpoints: Click left of line numbers to set breakpoints
+   ✓ Multiple terminals: Click + in terminal to open multiple
+   ✓ Extension recommendations: Install when VS Code prompts
+
+╔══════════════════════════════════════════════════════════════════╗
+║  🎊 YOU'RE ALL SET! Press F5 to start coding! 🎊                ║
+╚══════════════════════════════════════════════════════════════════╝
+
+Project: Deep Ensembles for Risk-Aware Decision Making
+Location: c:\Users\DELL\Desktop\ensemble
+Migration: Google Colab → VS Code ✓
+Date: 2026-02-10
